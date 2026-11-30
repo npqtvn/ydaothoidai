@@ -466,3 +466,154 @@ collections:
       - { name: cover, label: "Ảnh bìa", widget: image, required: false }
       - { name: excerpt, label: "Tóm tắt", widget: text, required: false }
       - { name: body, label: "Nội dung", widget: markdown }
+
+  # ================= TRANG HỎI ĐÁP (hoidap.ydaothoidai.com) =================
+  # Trang hỏi đáp đọc file này mỗi phút; lưu xong chờ khoảng 2–3 phút là trang hoidap đổi theo.
+  - name: hoidap
+    label: "💬 Trang Hỏi đáp"
+    files:
+      - name: noi_dung
+        label: "💬 Nội dung & giao diện trang hoidap.ydaothoidai.com"
+        file: public/hoidap/noi-dung.json
+        format: json
+        fields:
+          - { name: tieu_de, label: "Tiêu đề (đầu trang)", widget: string }
+          - { name: dong_phu, label: "Dòng chữ nhỏ dưới tiêu đề", widget: string, required: false }
+          - { name: logo, label: "Logo / ảnh đại diện trợ lý", widget: image, required: false }
+          - name: giao_dien
+            label: "🎨 Màu sắc, font chữ, ảnh nền"
+            widget: object
+            collapsed: true
+            fields:
+              - { name: mau_chu_dao, label: "Màu chủ đạo (nút gửi, chữ nhấn)", widget: color }
+              - { name: mau_nhan, label: "Màu nhấn (nút Inbox, khung nổi bật)", widget: color }
+              - { name: mau_nen, label: "Màu nền trang", widget: color }
+              - { name: mau_khung, label: "Màu khung tin nhắn của trợ lý", widget: color }
+              - { name: mau_chu, label: "Màu chữ", widget: color }
+              - { name: mau_tin_khach, label: "Màu khung tin nhắn của khách", widget: color }
+              - { name: anh_nen, label: "Ảnh nền (để trống = chỉ dùng màu nền)", widget: image, required: false }
+              - { name: do_mo_anh_nen, label: "Độ phủ màu nền lên ảnh nền (%) — càng cao ảnh càng mờ, chữ càng dễ đọc", widget: number, value_type: int, min: 0, max: 100, default: 85 }
+              - name: font_tieu_de
+                label: "Font tiêu đề"
+                widget: select
+                options: ["Playfair Display", "Lora", "Merriweather", "Noto Serif", "EB Garamond", "Cormorant Garamond", "Philosopher", "Be Vietnam Pro", "Montserrat", "Inter", "Roboto", "Nunito", "Quicksand"]
+              - name: font_noi_dung
+                label: "Font nội dung"
+                widget: select
+                options: ["Be Vietnam Pro", "Inter", "Roboto", "Montserrat", "Nunito", "Quicksand", "Lora", "Noto Serif", "Merriweather"]
+              - { name: co_chu, label: "Cỡ chữ (%)", widget: number, value_type: int, min: 85, max: 130, default: 100 }
+              - { name: bo_goc, label: "Bo góc (px)", widget: number, value_type: int, min: 0, max: 30, default: 16 }
+              - { name: do_rong, label: "Độ rộng khung chat trên máy tính (px)", widget: number, value_type: int, min: 560, max: 1100, default: 760 }
+              - { name: che_do_toi, label: "Tự chuyển nền tối khi điện thoại bật chế độ tối", widget: boolean, default: false }
+          - name: lien_he
+            label: "📩 Nút Inbox (góc trên bên phải)"
+            widget: object
+            collapsed: true
+            fields:
+              - { name: hien_nut, label: "Hiện nút Inbox", widget: boolean, default: true }
+              - { name: nhan_nut, label: "Chữ trên nút", widget: string, default: "Inbox Y Đạo" }
+              - { name: messenger, label: "Link Messenger (vd https://m.me/ydaothoidai) — để trống nếu không dùng", widget: string, required: false }
+              - { name: zalo, label: "Link Zalo (vd https://zalo.me/0979098191) — để trống nếu không dùng", widget: string, required: false }
+          - { name: loi_chao, label: "Lời chào đầu tiên (in đậm bằng **chữ**)", widget: text }
+          - { name: ghi_chu_chao, label: "Ghi chú nhỏ dưới lời chào", widget: text, required: false }
+          - name: goi_y
+            label: "Câu hỏi gợi ý (nút bấm nhanh)"
+            label_singular: "câu gợi ý"
+            widget: list
+            field: { name: cau, label: "Câu hỏi", widget: string }
+          - name: khoi
+            label: "🖼️ Khối trang trí (kéo thả để đổi thứ tự)"
+            label_singular: "khối"
+            widget: list
+            required: false
+            summary: "{{fields.tieu_de}}"
+            types:
+              - name: banner
+                label: "Ảnh banner"
+                widget: object
+                summary: "Banner {{fields.chu}}"
+                fields:
+                  - &hd_hien { name: hien, label: "Hiển thị khối này", widget: boolean, default: true }
+                  - &hd_vitri
+                    name: vi_tri
+                    label: "Vị trí"
+                    widget: select
+                    default: tren
+                    options:
+                      - { label: "Trên lời chào", value: tren }
+                      - { label: "Dưới lời chào (trước các câu hỏi)", value: duoi }
+                  - { name: anh, label: "Ảnh", widget: image }
+                  - { name: chu, label: "Chữ ghi dưới ảnh (tuỳ chọn)", widget: string, required: false }
+                  - { name: link, label: "Bấm vào ảnh mở link (tuỳ chọn)", widget: string, required: false }
+              - name: gioi_thieu
+                label: "Thẻ giới thiệu (ảnh + chữ + nút)"
+                widget: object
+                fields:
+                  - *hd_hien
+                  - *hd_vitri
+                  - name: bo_cuc
+                    label: "Bố cục"
+                    widget: select
+                    default: anh_trai
+                    options:
+                      - { label: "Ảnh nhỏ bên trái", value: anh_trai }
+                      - { label: "Ảnh nhỏ bên phải", value: anh_phai }
+                      - { label: "Ảnh lớn phía trên", value: anh_tren }
+                  - { name: anh, label: "Ảnh", widget: image, required: false }
+                  - { name: tieu_de, label: "Tiêu đề", widget: string, required: false }
+                  - { name: noi_dung, label: "Nội dung (in đậm bằng **chữ**)", widget: text, required: false }
+                  - { name: nut, label: "Chữ trên nút (để trống = không có nút)", widget: string, required: false }
+                  - { name: link, label: "Link của nút", widget: string, required: false }
+              - name: the
+                label: "Dãy thẻ (sản phẩm, bài viết…) — quẹt ngang"
+                widget: object
+                fields:
+                  - *hd_hien
+                  - *hd_vitri
+                  - { name: tieu_de, label: "Tiêu đề dãy thẻ", widget: string, required: false }
+                  - name: cac_the
+                    label: "Các thẻ"
+                    label_singular: "thẻ"
+                    widget: list
+                    summary: "{{fields.ten}}"
+                    fields:
+                      - { name: anh, label: "Ảnh", widget: image, required: false }
+                      - { name: ten, label: "Tên", widget: string }
+                      - { name: mo_ta, label: "Mô tả ngắn", widget: string, required: false }
+                      - { name: link, label: "Link", widget: string, required: false }
+              - name: van_ban
+                label: "Đoạn chữ / thông báo"
+                widget: object
+                fields:
+                  - *hd_hien
+                  - *hd_vitri
+                  - { name: tieu_de, label: "Tiêu đề (tuỳ chọn)", widget: string, required: false }
+                  - { name: noi_dung, label: "Nội dung (in đậm **chữ**, gạch đầu dòng bằng - )", widget: text }
+                  - name: kieu
+                    label: "Kiểu khung"
+                    widget: select
+                    default: thuong
+                    options:
+                      - { label: "Khung thường", value: thuong }
+                      - { label: "Khung nổi bật (màu nhấn)", value: noi_bat }
+          - name: chan_trang
+            label: "Chân trang"
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ghi_chu, label: "Ghi chú dưới ô nhập câu hỏi", widget: text, required: false }
+              - name: links
+                label: "Các link"
+                label_singular: "link"
+                widget: list
+                summary: "{{fields.chu}}"
+                fields:
+                  - { name: chu, label: "Chữ", widget: string }
+                  - { name: link, label: "Link", widget: string }
+          - { name: seo_title, label: "Tiêu đề khi chia sẻ link / trên Google", widget: string }
+          - { name: seo_description, label: "Mô tả khi chia sẻ link / trên Google", widget: text }
+          - { name: share_image, label: "Ảnh khi chia sẻ link lên Facebook/Zalo", widget: image, required: false }
+          - name: loi_dan_ai
+            label: "🤖 Lời dặn thêm cho trợ lý AI (tuỳ chọn). Ví dụ: Tháng này có khuyến mãi Trà Giải Cảm, hãy nhắc khi khách hỏi về cảm cúm."
+            widget: text
+            required: false

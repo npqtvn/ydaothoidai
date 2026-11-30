@@ -1,0 +1,70 @@
+{
+  "tieu_de": "Hỏi Đáp Cùng Y Đạo Thời Đại",
+  "dong_phu": "Hỏi đáp Đông y 24/7 · nguồn từ kho sách YHCT và kinh nghiệm lâm sàng từ Y Đạo Thời Đại",
+  "logo": "/uploads/logo.png",
+  "seo_title": "Hỏi Đáp Cùng Y Đạo Thời Đại — Hỏi đáp Đông y 24/7",
+  "seo_description": "Đặt câu hỏi về sức khoẻ, vị thuốc, dưỡng sinh theo Đông y. Trả lời dựa trên kho sách YHCT và kinh nghiệm lâm sàng từ Y Đạo Thời Đại.",
+  "share_image": "/uploads/banner-mang-xa-hoi.webp",
+  "giao_dien": {
+    "mau_chu_dao": "#2f4a2b",
+    "mau_nhan": "#b8893b",
+    "mau_nen": "#f7f2e6",
+    "mau_khung": "#fffdf8",
+    "mau_chu": "#2a2a22",
+    "mau_tin_khach": "#2f4a2b",
+    "anh_nen": "",
+    "do_mo_anh_nen": 85,
+    "font_tieu_de": "Playfair Display",
+    "font_noi_dung": "Be Vietnam Pro",
+    "co_chu": 100,
+    "bo_goc": 16,
+    "do_rong": 760,
+    "che_do_toi": false
+  },
+  "lien_he": {
+    "hien_nut": true,
+    "nhan_nut": "Inbox Y Đạo",
+    "messenger": "https://m.me/ydaothoidai",
+    "zalo": "https://zalo.me/0979098191"
+  },
+  "loi_chao": "Chào bạn! 🌿 Mình là trợ lý hỏi đáp Đông y của **Y Đạo Thời Đại**. Bạn muốn hỏi về triệu chứng, vị thuốc, bài thuốc hay cách dưỡng sinh nào?",
+  "ghi_chu_chao": "Dựa theo kinh nghiệm lâm sàng hiện có. Với bệnh cụ thể, bạn nên inbox cho Y Đạo Thời Đại để được hỏi thăm tình trạng cụ thể và tư vấn chính xác hơn nhé.",
+  "goi_y": [
+    "Tôi hay mất ngủ, Đông y khuyên gì?",
+    "Ăn xong hay đầy bụng là do đâu?",
+    "Lạnh tay chân về mùa đông nên làm gì?",
+    "Đương quy có tác dụng gì?"
+  ],
+  "khoi": [
+    {
+      "type": "gioi_thieu",
+      "hien": true,
+      "vi_tri": "tren",
+      "bo_cuc": "anh_trai",
+      "anh": "/uploads/luong-y-tuan-nguyen.webp",
+      "tieu_de": "Lương Y – Dược Sĩ Tuấn Nguyễn",
+      "noi_dung": "Đồng hành cùng bạn chăm sóc sức khoẻ bằng Đông y và trà thảo mộc tự nhiên.",
+      "nut": "Xem trà thảo mộc",
+      "link": "https://trathaomoc.ydaothoidai.com"
+    },
+    {
+      "type": "the",
+      "hien": false,
+      "vi_tri": "duoi",
+      "tieu_de": "Trà thảo mộc Y Đạo",
+      "cac_the": [
+        { "anh": "/uploads/tra-bo-khi-huyet-ly.webp", "ten": "Trà Bổ Khí Huyết", "mo_ta": "Bổ khí, dưỡng huyết", "link": "https://trathaomoc.ydaothoidai.com/tra/tra-bo-khi-huyet/" },
+        { "anh": "/uploads/tra-dau-lung.webp", "ten": "Trà Đau Lưng", "mo_ta": "Đau lưng, mỏi gối", "link": "https://trathaomoc.ydaothoidai.com/tra/tra-dau-lung/" },
+        { "anh": "/uploads/tra-giai-cam.webp", "ten": "Trà Giải Cảm", "mo_ta": "Cảm mạo, sổ mũi", "link": "https://trathaomoc.ydaothoidai.com/tra/tra-giai-cam/" }
+      ]
+    }
+  ],
+  "chan_trang": {
+    "ghi_chu": "Thông tin chỉ để tham khảo, không thay thế việc khám và điều trị. Câu hỏi được lưu ẩn danh để cải thiện nội dung.",
+    "links": [
+      { "chu": "ydaothoidai.com", "link": "https://ydaothoidai.com" },
+      { "chu": "Trà thảo mộc Y Đạo", "link": "https://trathaomoc.ydaothoidai.com" }
+    ]
+  },
+  "loi_dan_ai": ""
+}
