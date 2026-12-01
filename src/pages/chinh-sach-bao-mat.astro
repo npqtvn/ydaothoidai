@@ -1,0 +1,68 @@
+---
+// Chính sách bảo mật — bắt buộc để ứng dụng Meta (Messenger) được duyệt; cũng dùng làm "Hướng dẫn xoá dữ liệu".
+import Base from '../layouts/Base.astro';
+import settings from '../data/settings.json';
+const capNhat = '01/12/2026';
+---
+<Base title="Chính sách bảo mật">
+  <section class="section">
+    <div class="container legal">
+      <h1>Chính sách bảo mật</h1>
+      <p class="muted">Cập nhật ngày {capNhat}</p>
+
+      <p>Y Đạo Thời Đại tôn trọng thông tin của quý khách. Trang này giải thích chúng tôi thu thập gì, dùng vào việc gì và quý khách có thể yêu cầu xoá như thế nào, khi quý khách đặt trà trên website hoặc nhắn tin với Fanpage Y Đạo Thời Đại.</p>
+
+      <h2>1. Thông tin chúng tôi thu thập</h2>
+      <ul>
+        <li><b>Khi nhắn tin với Fanpage</b> (Facebook Messenger và các kênh nhắn tin khác): nội dung tin nhắn, tên hiển thị và mã định danh mà nền tảng cung cấp cho Fanpage.</li>
+        <li><b>Khi đặt trà trên website</b>: họ tên, số điện thoại, địa chỉ giao hàng, loại trà, số lượng và ghi chú quý khách tự điền.</li>
+      </ul>
+      <p>Chúng tôi không thu thập mật khẩu, thông tin thẻ ngân hàng hay danh sách bạn bè của quý khách.</p>
+
+      <h2>2. Mục đích sử dụng</h2>
+      <ul>
+        <li>Trả lời câu hỏi và tư vấn chọn trà phù hợp.</li>
+        <li>Xác nhận, giao đơn và chăm sóc khách hàng.</li>
+        <li>Cải thiện chất lượng tư vấn (thống kê ẩn danh các câu hỏi thường gặp).</li>
+      </ul>
+      <p>Chúng tôi <b>không bán</b> và không chia sẻ thông tin của quý khách cho bên thứ ba vì mục đích quảng cáo.</p>
+
+      <h2>3. Trả lời tự động</h2>
+      <p>Một số tin nhắn về tư vấn trà được trợ lý tự động trả lời. Trợ lý dùng dịch vụ AI của Anthropic (Claude) để soạn câu trả lời từ nội dung tin nhắn. Các câu hỏi về giá, đơn hàng hoặc cần tư vấn riêng sẽ được chuyển cho nhân viên. Thông tin tư vấn chỉ mang tính tham khảo, không thay thế việc thăm khám của thầy thuốc.</p>
+
+      <h2>4. Nơi lưu trữ và bên xử lý</h2>
+      <p>Dữ liệu được lưu trên hạ tầng Cloudflare. Các bên tham gia xử lý gồm: Meta (Facebook Messenger), Cloudflare (lưu trữ), Anthropic (soạn câu trả lời tự động), Google (gửi email thông báo nội bộ cho Y Đạo Thời Đại). Mỗi bên chỉ nhận phần dữ liệu cần cho việc của mình.</p>
+
+      <h2>5. Thời gian lưu</h2>
+      <p>Nhật ký tin nhắn lưu tối đa 12 tháng; thông tin đơn hàng lưu tối đa 24 tháng để phục vụ bảo hành, chăm sóc khách hàng. Sau đó dữ liệu được tự động xoá.</p>
+
+      <h2 id="xoa-du-lieu">6. Yêu cầu xem hoặc xoá dữ liệu</h2>
+      <p>Quý khách có thể yêu cầu xem, sửa hoặc xoá thông tin của mình bất cứ lúc nào bằng cách:</p>
+      <ul>
+        <li>Nhắn tin cho Fanpage <a href="https://www.facebook.com/ydaothoidai/">facebook.com/ydaothoidai</a> với nội dung "Xoá dữ liệu của tôi", hoặc</li>
+        <li>Nhắn Zalo <a href={settings.zalo}>{settings.hotline_display}</a>.</li>
+      </ul>
+      <p>Chúng tôi sẽ xác nhận và xoá toàn bộ tin nhắn, thông tin đơn hàng của quý khách trong hệ thống của Y Đạo Thời Đại trong vòng 30 ngày. Quý khách cũng có thể tự xoá cuộc trò chuyện trong ứng dụng Messenger.</p>
+
+      <h2>7. Liên hệ</h2>
+      <p>Y Đạo Thời Đại — Zalo / điện thoại: {settings.hotline_display} — Fanpage: facebook.com/ydaothoidai</p>
+
+      <hr />
+      <h2 lang="en">Privacy Policy (English summary)</h2>
+      <div lang="en">
+        <p>Y Đạo Thời Đại collects the content of messages sent to our Facebook Page (plus the display name and page-scoped ID provided by Meta) and order details entered on our website (name, phone, address). We use this data only to answer questions, advise on herbal tea and fulfil orders. Some tea-consultation messages are answered by an automated assistant powered by Anthropic's Claude; pricing, orders and personal consultations are handed over to our staff. Data is stored on Cloudflare; processors are Meta, Cloudflare, Anthropic and Google (internal email notifications). We never sell personal data. Message logs are kept for up to 12 months and order data for up to 24 months.</p>
+        <p><b>Data deletion:</b> send "Delete my data" to our Facebook Page or Zalo {settings.hotline_display}; we will delete all your messages and order data within 30 days.</p>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .legal { max-width: 760px; }
+  .legal h1 { margin-bottom: 4px; }
+  .legal h2 { font-size: 1.2rem; margin: 28px 0 8px; }
+  .legal ul { padding-left: 20px; }
+  .legal li { margin: 6px 0; }
+  .legal .muted { opacity: .65; margin-top: 0; }
+  .legal hr { margin: 36px 0 8px; border: 0; border-top: 1px solid color-mix(in srgb, currentColor 15%, transparent); }
+</style>
