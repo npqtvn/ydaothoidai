@@ -387,7 +387,7 @@ collections:
           - { name: address, label: "Địa chỉ", widget: string, required: false }
           - { name: map_embed, label: "Mã nhúng Google Maps (<iframe…>)", widget: text, required: false }
           - { name: owner, label: "Người phụ trách", widget: string, required: false }
-          - { name: form_endpoint, label: "Link nhận đơn (Google Apps Script). Để trống = gửi đơn qua Zalo", widget: string, required: false }
+          - { name: form_endpoint, label: "Link nhận đơn (mặc định https://hoidap.ydaothoidai.com/api/don → n8n gửi email báo đơn). Để trống = gửi đơn qua Zalo", widget: string, required: false }
           - { name: footer_note, label: "Ghi chú cuối trang", widget: text, required: false }
           - name: nav
             label: "Menu"

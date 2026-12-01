@@ -31,7 +31,7 @@
   "address": "",
   "map_embed": "",
   "owner": "Lương Y – Dược Sĩ Tuấn Nguyễn",
-  "form_endpoint": "",
+  "form_endpoint": "https://hoidap.ydaothoidai.com/api/don",
   "footer_note": "Sản phẩm không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh.",
   "nav": [
     {
