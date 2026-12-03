@@ -617,3 +617,40 @@ collections:
             label: "🤖 Lời dặn thêm cho trợ lý AI (tuỳ chọn). Ví dụ: Tháng này có khuyến mãi Trà Giải Cảm, hãy nhắc khi khách hỏi về cảm cúm."
             widget: text
             required: false
+
+      # Link Shopee tiếp thị liên kết: hoidap và bình luận nhóm FB tự chèn link khi câu trả lời nhắc tới từ khoá
+      - name: shopee
+        label: "🛒 Link Shopee (chèn vào câu trả lời hoidap và bình luận)"
+        file: public/hoidap/shopee.json
+        format: json
+        fields:
+          - name: hoidap
+            label: "💬 Trên trang hoidap.ydaothoidai.com"
+            widget: object
+            fields:
+              - { name: bat, label: "Bật chèn link", widget: boolean, default: true }
+              - { name: toi_da, label: "Tối đa số link Shopee mỗi câu trả lời", widget: number, value_type: int, min: 1, max: 10, default: 4 }
+              - { name: bieu_tuong, label: "Biểu tượng đặt sau chữ có link (để trống = không có)", widget: string, required: false, default: "🛒" }
+              - { name: ghi_chu, label: "Dòng ghi chú nhỏ dưới câu trả lời có link Shopee (để trống = không hiện)", widget: string, required: false }
+          - name: binh_luan
+            label: "📝 Trong bình luận nhóm Facebook (binhluan-ydao)"
+            widget: object
+            fields:
+              - { name: bat, label: "Bật chèn link vào bản nháp bình luận", widget: boolean, default: true }
+              - { name: toi_da, label: "Tối đa số link mỗi bình luận", widget: number, value_type: int, min: 1, max: 5, default: 2 }
+              - { name: mo_dau, label: "Câu dẫn trước danh sách link (cuối bình luận)", widget: string, required: false, default: "Tham khảo:" }
+          - name: muc
+            label: "Danh sách dược liệu / thực phẩm chức năng"
+            label_singular: "mục"
+            widget: list
+            summary: "{{fields.ten}} · {{fields.loai}}"
+            fields:
+              - { name: ten, label: "Tên hiển thị (vd: Hoàng kỳ)", widget: string }
+              - { name: loai, label: "Loại", widget: select, options: ["Dược liệu", "Thực phẩm chức năng", "Trà / thực phẩm", "Dụng cụ", "Khác"], default: "Dược liệu" }
+              - { name: tu_khoa, label: "Từ khoá (cách nhau bằng dấu phẩy). Câu trả lời nhắc tới từ nào thì gắn link vào chữ đó. Vd: hoàng kỳ, huỳnh kỳ, bắc kỳ", widget: string }
+              - name: link
+                label: "Link Shopee tiếp thị liên kết (vd https://s.shopee.vn/...)"
+                widget: string
+                pattern: ['^https://(([a-z0-9-]+\.)?shopee\.vn|shope\.ee|([a-z0-9-]+\.)?shp\.ee)/', "Phải là link Shopee bắt đầu bằng https:// (s.shopee.vn, shopee.vn, shope.ee)"]
+              - { name: an, label: "Tạm ẩn (không chèn link này)", widget: boolean, default: false, required: false }
+              - { name: ghi_chu, label: "Ghi chú riêng (chỉ mình xem)", widget: text, required: false }
