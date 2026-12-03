@@ -639,6 +639,13 @@ collections:
               - { name: bat, label: "Bật chèn link vào bản nháp bình luận", widget: boolean, default: true }
               - { name: toi_da, label: "Tối đa số link mỗi bình luận", widget: number, value_type: int, min: 1, max: 5, default: 2 }
               - { name: mo_dau, label: "Câu dẫn trước danh sách link (cuối bình luận)", widget: string, required: false, default: "Tham khảo:" }
+          - name: tin_nhan
+            label: "✉️ Trong tin nhắn trả lời khách (Messenger, Zalo, TikTok… qua Pancake/Meta)"
+            widget: object
+            fields:
+              - { name: bat, label: "Bật chèn link vào tin nhắn", widget: boolean, default: true }
+              - { name: toi_da, label: "Tối đa số link mỗi lượt trả lời (link đã gửi trong hội thoại sẽ không gửi lại)", widget: number, value_type: int, min: 1, max: 3, default: 1 }
+              - { name: mo_dau, label: "Câu dẫn trước link (gửi thành một tin ngắn cuối cùng)", widget: string, required: false, default: "Dạ anh/chị có thể tham khảo thêm ạ:" }
           - name: muc
             label: "Danh sách dược liệu / thực phẩm chức năng"
             label_singular: "mục"
