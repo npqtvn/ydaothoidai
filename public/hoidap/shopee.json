@@ -1,9 +1,39 @@
 {
- "hoidap": { "bat": true, "toi_da": 4, "bieu_tuong": "🛒", "ghi_chu": "🛒 Link mua dược liệu dẫn tới Shopee (link tiếp thị liên kết), chỉ để tham khảo. Hỏi thầy thuốc trước khi dùng." },
- "binh_luan": { "bat": true, "toi_da": 2, "mo_dau": "Tham khảo:" },
- "muc": [
-  { "ten": "Hoàng kỳ", "loai": "Dược liệu", "tu_khoa": "hoàng kỳ, huỳnh kỳ, bắc kỳ", "link": "https://shopee.vn/search?keyword=ho%C3%A0ng%20k%E1%BB%B3", "an": false, "ghi_chu": "Ví dụ — thay bằng link tiếp thị liên kết" },
-  { "ten": "Táo đỏ", "loai": "Dược liệu", "tu_khoa": "táo đỏ, đại táo, táo tàu", "link": "https://shopee.vn/search?keyword=t%C3%A1o%20%C4%91%E1%BB%8F", "an": false, "ghi_chu": "Ví dụ — thay bằng link tiếp thị liên kết" },
-  { "ten": "Kỷ tử", "loai": "Dược liệu", "tu_khoa": "kỷ tử, câu kỷ tử, kỉ tử", "link": "https://shopee.vn/search?keyword=k%E1%BB%B7%20t%E1%BB%AD", "an": false, "ghi_chu": "Ví dụ — thay bằng link tiếp thị liên kết" }
- ]
+  "hoidap": {
+    "bat": true,
+    "toi_da": 4,
+    "bieu_tuong": "",
+    "ghi_chu": ""
+  },
+  "binh_luan": {
+    "bat": false,
+    "toi_da": 2,
+    "mo_dau": "Tham khảo:"
+  },
+  "muc": [
+    {
+      "ten": "Hoàng kỳ",
+      "loai": "Dược liệu",
+      "tu_khoa": "hoàng kỳ, huỳnh kỳ, bắc kỳ",
+      "link": "https://s.shopee.vn/6L6UePnfLp",
+      "an": false,
+      "ghi_chu": ""
+    },
+    {
+      "ten": "Táo đỏ",
+      "loai": "Dược liệu",
+      "tu_khoa": "táo đỏ, đại táo, táo tàu",
+      "link": "https://s.shopee.vn/4VeqT5hGUe",
+      "an": false,
+      "ghi_chu": ""
+    },
+    {
+      "ten": "Kỷ tử",
+      "loai": "Dược liệu",
+      "tu_khoa": "kỷ tử, câu kỷ tử, kỉ tử",
+      "link": "https://s.shopee.vn/4B204XBINh",
+      "an": false,
+      "ghi_chu": ""
+    }
+  ]
 }
